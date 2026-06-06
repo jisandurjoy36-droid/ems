@@ -1,0 +1,22 @@
+# Logs
+logs/
+*.log
+
+# Uploaded user content (keep folder structure via .gitkeep)
+assets/uploads/gallery/*
+assets/uploads/packages/*
+assets/uploads/profiles/*
+assets/uploads/references/*
+assets/uploads/invoices/*
+!assets/uploads/**/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Environment / local config overrides
+config/config.local.php
